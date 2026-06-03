@@ -246,6 +246,13 @@ Project2/
 
 ## Running the Application
 
+Clone the repository:
+
+```bash
+git clone git@github.com:enase-elhaj/supply-chain-inventory-dashboard.git
+cd supply-chain-inventory-dashboard
+```
+
 Create and activate a virtual environment:
 
 ```bash
@@ -265,14 +272,11 @@ Run the dashboard:
 python3 app.py
 ```
 
-Open:
+Open the application in your browser:
 
 ```text
 http://127.0.0.1:8050
 ```
-
-in your browser.
-
 ---
 
 ## Future Improvements
