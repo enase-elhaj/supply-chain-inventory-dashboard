@@ -251,6 +251,10 @@ Clone the repository:
 ```bash
 git clone git@github.com:enase-elhaj/supply-chain-inventory-dashboard.git
 cd supply-chain-inventory-dashboard
+
+
+git clone https://github.com/enase-elhaj/supply-chain-inventory-dashboard.git
+cd supply-chain-inventory-dashboard
 ```
 
 Create and activate a virtual environment:
